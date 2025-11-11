@@ -1,0 +1,94 @@
+# Python String Operations Practice
+# Version: Python 3.11.4
+
+# Empty strings
+s = ''
+s = ""
+s = ''' '''
+s = "' '"
+
+# String concatenation
+name = 'Ajay'
+name1 = "Krishna"
+print(name + name1)             # AjayKrishna
+print(name + ' ' + name1)       # Ajay Krishna
+
+# Repetition
+print(name * 10)
+print('*' * 100)
+print('-' * 10)
+
+# Indexing
+name = 'Ajay Kumar'
+print(name[3])      # y
+print(name[-2])     # a
+print(name[-5])     # K
+print(name[1])      # j
+
+# Slicing
+names = 'AjayKrishnaSatishNishithaPreethiRuchitha'
+print(names[0:4])     # Ajay
+print(names[4:11])    # Krishna
+print(names[11:17])   # Satish
+print(names[17:25])   # Nishitha
+print(names[25:32])   # Preethi
+print(names[32:])     # Ruchitha
+print(names[::-1])    # Reverse string
+
+# Reverse individual parts
+print(names[10:3:-1])   # anhsirK
+print(names[16:10:-1])  # hsitaS
+print(names[24:16:-1])  # ahtihsiN
+print(names[31:24:-1])  # ihteerP
+print(names[39:31:-1])  # ahtihcuR
+
+# Membership operators
+print('Ajay' in names)      # True
+print('nithin' in names)    # False
+print('sahithi' not in names)  # True
+
+# String case functions
+print(names.upper())
+print(names.lower())
+print(names.swapcase())
+
+# Capitalization and title
+l = 'python programming language'
+print(l.capitalize())
+print(l.title())
+
+# Special casefold example
+print("ß".casefold())   # ss
+
+# Centering and alignment
+print(l.center(50, '*'))
+print(l.center(50, '-'))
+print(l.center(50, '_'))
+print(l.ljust(50, '-') + ':')
+print(l.rjust(50, '-'))
+
+# Zero fill
+print('2'.zfill(6))
+print('202'.zfill(6))
+print('202123'.zfill(6))
+
+# String searching
+print(names.find('j'))     # 1
+print(names.find('a'))     # 2
+print(names.find('Ajay'))  # 0
+print(names.rfind('a'))    # 39
+print(names.index('K'))    # 4
+print(names.count('a'))    # 5
+print(names.count('e'))    # 2
+print(names.count('i'))    # 6
+
+# Replace examples
+print(names.replace('a', '*'))
+print(names.replace('sh', ''))
+print(names.replace('sh', '00'))
+print(names.replace('sh', '-00-'))
+print(names.replace('Ajay', 'Anirudh'))
+
+# Translation (maketrans and translate)
+trans_table = str.maketrans('AEIOUaeiou', '1234500000')
+print(names.translate(trans_table))
